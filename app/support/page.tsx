@@ -83,7 +83,7 @@ const faqJsonLd = {
       name: "通話できる時間と、元に戻るタイミングは？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "通話は、かけた人の1日の通話時間を使います。通話時間は毎朝3時に元に戻ります。無料会員は1日3時間使えます。プレミアム会員は、2026年12月に予定しているアプリの更新から1日10時間になります（それまでは1日3時間）。",
+        text: "通話は、かけた人の1日の通話時間を使います。通話時間は毎朝3時に元に戻ります。無料会員は1日3時間、プレミアム会員は1日10時間使えます。",
       },
     },
     {
@@ -115,7 +115,7 @@ const faqJsonLd = {
       name: "1年プランはいつから使えますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "1年プラン（10,000円・税込）は2027年1月1日から提供します。1ヶ月プラン（1,000円・税込）の12ヶ月分より2,000円おトクです。",
+        text: "1年プラン（10,000円・税込）は、2026年12月11日からアプリで購入できます。1ヶ月プラン（1,000円・税込）の12ヶ月分より2,000円おトクです。",
       },
     },
     {
@@ -123,7 +123,7 @@ const faqJsonLd = {
       name: "2027年から無料で使える回数は変わりますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "無料会員の回数・時間は変わりません。これからも、いいね・スキップ5回、行きたい！3回、通話3時間です。プレミアム会員は、2026年12月に予定しているアプリの更新から、行きたい！が無制限、通話が1日10時間になります。いいね・スキップは30回のままです。",
+        text: "無料会員の回数・時間は変わりません。これからも、いいね・スキップ5回、行きたい！3回、通話3時間です。プレミアム会員は、2026年12月11日から、行きたい！が無制限、通話が1日10時間になりました。いいね・スキップは30回のままです。",
       },
     },
     {
@@ -371,7 +371,7 @@ export default function SupportPage() {
                 <span aria-hidden="true" className="hidden shrink-0 text-xl leading-6 font-bold text-brand-600 group-open:inline">－</span>
               </summary>
               <div className="px-6 pb-6 -mt-2">
-                <p className="!mb-0"><Phrase>{"A. 通話は、かけた人の1日の通話時間を使います。通話時間は毎朝3時に元に戻ります。無料会員は1日3時間使えます。プレミアム会員は、2026年12月に予定しているアプリの更新から1日10時間になります（それまでは1日3時間）。"}</Phrase></p>
+                <p className="!mb-0"><Phrase>{"A. 通話は、かけた人の1日の通話時間を使います。通話時間は毎朝3時に元に戻ります。無料会員は1日3時間、プレミアム会員は1日10時間使えます。"}</Phrase></p>
               </div>
             </details>
 
@@ -415,7 +415,7 @@ export default function SupportPage() {
                 <span aria-hidden="true" className="hidden shrink-0 text-xl leading-6 font-bold text-brand-600 group-open:inline">－</span>
               </summary>
               <div className="px-6 pb-6 -mt-2">
-                <p className="!mb-0"><Phrase>{"A. 1年プラン（10,000円・税込）は2027年1月1日から提供します。1ヶ月プラン（1,000円・税込）の12ヶ月分より2,000円おトクです。"}</Phrase></p>
+                <p className="!mb-0"><Phrase>{"A. 1年プラン（10,000円・税込）は、2026年12月11日からアプリで購入できます。1ヶ月プラン（1,000円・税込）の12ヶ月分より2,000円おトクです。"}</Phrase></p>
               </div>
             </details>
 
@@ -426,7 +426,7 @@ export default function SupportPage() {
                 <span aria-hidden="true" className="hidden shrink-0 text-xl leading-6 font-bold text-brand-600 group-open:inline">－</span>
               </summary>
               <div className="px-6 pb-6 -mt-2">
-                <p className="!mb-0"><Phrase>{"A. 無料会員の回数・時間は変わりません。これからも、いいね・スキップ5回、行きたい！3回、通話3時間です。プレミアム会員は、2026年12月に予定しているアプリの更新から、行きたい！が無制限、通話が1日10時間になります。いいね・スキップは30回のままです。"}</Phrase></p>
+                <p className="!mb-0"><Phrase>{"A. 無料会員の回数・時間は変わりません。これからも、いいね・スキップ5回、行きたい！3回、通話3時間です。プレミアム会員は、2026年12月11日から、行きたい！が無制限、通話が1日10時間になりました。いいね・スキップは30回のままです。"}</Phrase></p>
               </div>
             </details>
 
