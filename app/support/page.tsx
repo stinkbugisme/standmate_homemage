@@ -128,10 +128,10 @@ const faqJsonLd = {
     },
     {
       "@type": "Question",
-      name: "本人確認はありますか？",
+      name: "安心して使うための仕組みはありますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "スタンドメイトには、身分証を提出する本人確認はありません。登録はiPhoneならApple、AndroidならGoogleのアカウントで行い、年齢はプロフィールで18〜80歳の中から選ぶので、17歳以下は選べません。18歳未満と思われる人を見つけたら、通報の理由「子どもの安全に関わる問題」から運営に知らせてください。",
+        text: "スタンドメイトでは、会う前にトークと通話で相手の様子を確かめられます。困った相手は、通報とブロックができます。通報した相手は自動でブロックされ、運営が24時間以内に内容を確認します。利用できるのは18歳以上の方です。18歳未満と思われる人を見つけたら、通報の理由「子どもの安全に関わる問題」から運営に知らせてください。",
       },
     },
     {
@@ -432,12 +432,12 @@ export default function SupportPage() {
 
             <details className="group border border-gray-100 rounded-xl hover:border-brand-200 transition-colors">
               <summary className="flex cursor-pointer list-none items-start gap-3 p-6 [&::-webkit-details-marker]:hidden">
-                <h3 className="!text-brand-500 !my-0 flex-1"><Phrase>{"Q. 本人確認はありますか？"}</Phrase></h3>
+                <h3 className="!text-brand-500 !my-0 flex-1"><Phrase>{"Q. 安心して使うための仕組みはありますか？"}</Phrase></h3>
                 <span aria-hidden="true" className="shrink-0 text-xl leading-6 font-bold text-brand-600 group-open:hidden">＋</span>
                 <span aria-hidden="true" className="hidden shrink-0 text-xl leading-6 font-bold text-brand-600 group-open:inline">－</span>
               </summary>
               <div className="px-6 pb-6 -mt-2">
-                <p className="!mb-0"><Phrase>{"A. スタンドメイトには、身分証を提出する本人確認はありません。登録はiPhoneならApple、AndroidならGoogleのアカウントで行い、年齢はプロフィールで18〜80歳の中から選ぶので、17歳以下は選べません。18歳未満と思われる人を見つけたら、通報の理由「子どもの安全に関わる問題」から運営に知らせてください。"}</Phrase></p>
+                <p className="!mb-0"><Phrase>{"A. スタンドメイトでは、会う前にトークと通話で相手の様子を確かめられます。困った相手は、通報とブロックができます。通報した相手は自動でブロックされ、運営が24時間以内に内容を確認します。利用できるのは18歳以上の方です。18歳未満と思われる人を見つけたら、通報の理由「子どもの安全に関わる問題」から運営に知らせてください。"}</Phrase></p>
               </div>
             </details>
 
