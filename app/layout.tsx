@@ -28,6 +28,10 @@ const defaultDescription =
 export const metadata: Metadata = {
   verification: {
     google: "U9h-E_RXLVeOTGkxk5Rps_O4cKBRezg00JsCir2s6h4",
+    other: {
+      "business-profile-verification":
+        "TwqeKfEWfb9KCBqxhGD6qShul_YVY0CNeIEmIPYJj5Q",
+    },
   },
   metadataBase: new URL(siteUrl),
   title: {
