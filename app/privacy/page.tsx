@@ -80,6 +80,7 @@ export default function PrivacyPolicy() {
             <li><strong>デバイス情報</strong>：デバイスID、OS種別・バージョン、アプリバージョン</li>
             <li><strong>ログ情報</strong>：アクセス日時、IPアドレス、利用機能、エラーログ</li>
             <li><strong>プッシュ通知トークン</strong>：Expoが発行するプッシュ通知用トークン</li>
+            <li><strong>通話の品質情報</strong>：音声通話中の声の途切れ、遅れ、つなぎ直しの回数など、通信の状態を示す数値（音声の内容は含みません）</li>
           </ul>
 
           <h3>2.3 端末の機能へのアクセス</h3>
@@ -117,6 +118,7 @@ export default function PrivacyPolicy() {
             <li>マッチング機能の提供（いいね、スキップ、相互マッチング）</li>
             <li>メッセージ機能の提供（写真・動画の送信を含む）</li>
             <li>音声通話機能の提供および1日の通話時間の管理</li>
+            <li>音声通話の音質の確認および改善</li>
             <li>観戦募集機能の提供</li>
             <li>プレミアム会員機能の提供および管理</li>
             <li>サブスクリプション料金の請求および決済処理の管理</li>
@@ -291,6 +293,7 @@ export default function PrivacyPolicy() {
         <section className="!mb-0 border-t border-gray-100 pt-8">
           <p className="text-center !text-gray-500">制定日：2025年10月14日</p>
           <p className="text-center !text-gray-500">改定日：2026年10月30日（音声通話、メッセージでの写真・動画送信、さくらインターネットへの委託、アプリからのアカウント削除に対応）</p>
+          <p className="text-center !text-gray-500">改定日：2027年1月2日（通話の品質情報の取得を追加）</p>
           <p className="text-center text-sm !text-gray-400">（個人情報保護法 令和4年4月1日施行改正対応版）</p>
         </section>
       </div>
